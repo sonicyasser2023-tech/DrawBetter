@@ -1,0 +1,8 @@
+
+{
+  "name": "DrawBetter (تحسن في الرسم)",
+  "description": "An AI-powered application for artists to rate their drawings, get technical advice, detect AI art, and complete daily missions to level up their skills.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
